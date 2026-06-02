@@ -1,3 +1,4 @@
+#=================== ИМПОРТ МОДУЛЕЙ ===============================#
 from config import TOKEN, ADMIN
 ADMIN = int(ADMIN)
 import vk_api
@@ -6,6 +7,7 @@ from vk_api.longpoll import VkLongPoll, VkEventType
 #импорт своих модулей
 from keyboards import get_keyboard
 from utils import save_user, load_user, save_quiz_data
+
 
 import random
 import time
